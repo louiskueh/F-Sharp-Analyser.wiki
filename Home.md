@@ -10,5 +10,7 @@
 
 * Learn F# - **Record own learning** 
   * Use only functional language
+  * Tom Clarke F# course, 1 ,2 ,3
+    * Exclude lamda calculus, combinators & assessed work
 
 GOAL: Combine with Ionide. Otherwise standalone extension together with Ionide
