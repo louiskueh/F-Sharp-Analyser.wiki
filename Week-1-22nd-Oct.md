@@ -16,7 +16,7 @@ Error in file Program.fs on line 2 starting at column 19
    abstract member print : unit -> unit
 ```
 * Deterministic  -  **yes** 
-* Heuristic - **to a certain extent**
+* Heuristic - **to a certain extent ?** - What is the difference between heuristics/deterministic? Warnings/mistakes that are hard to catch? 
 
 E.g. 
 
@@ -26,5 +26,5 @@ Error in file Program.fs on line 6 starting at column 23
     let x = List.fold (fun x y -> x + y) 0 [1;2;3]
 ```
 
-* Work on improving existing fsharp lint which is already integrated into ionide?
-* look into how fsharp lint works and assess whether to build framework?
+* Work on improving existing Fsharp lint which is already integrated into ionide?
+* look into how Fsharp lint works and assess whether to build framework?
