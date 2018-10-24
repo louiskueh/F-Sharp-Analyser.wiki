@@ -2,6 +2,7 @@
 * [F-sharp Lint](http://fsprojects.github.io/FSharpLint/)
   * Only checks style
   * Uses **MS Build Task** / console
+  * Within *ionide* - *not sure?*
 
 let the user know of problems through [matching user defined hints](http://fsprojects.github.io/FSharpLint/Hints.html) a la [HLint](http://community.haskell.org/~ndm/hlint/), and also by using custom rules written in F# similar to the rules in [Mascot](http://mascot.x9c.fr/manual.html) and [StyleCop](http://stylecop.codeplex.com/).
 
