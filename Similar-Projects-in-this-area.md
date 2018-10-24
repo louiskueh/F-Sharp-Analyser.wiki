@@ -20,5 +20,6 @@ Error in file Program.fs on line 6 starting at column 23
 
 
 * [Haskel - HLint](https://github.com/ndmitchell/hlint)
-
+* [Elixir - Credo](https://github.com/rrrene/credo)
+  * Static analysis
 * [Rosyln C# - However it's Procedural programming](https://docs.microsoft.com/en-us/visualstudio/extensibility/getting-started-with-roslyn-analyzers?view=vs-2017)
