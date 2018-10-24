@@ -2,10 +2,10 @@
 
 # Research 
 * What others have done in this area
-* Compile Ionide + source code 
 
 # Implementation
 * Initial Implementation
 
 # Learning F sharp
-* Checkout fable for learning F#
+* Tom Clarke F# course, 1 ,2 ,3
+  * Exclude lamda calculus, combinators & assessed work
