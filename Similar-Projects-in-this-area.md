@@ -1,2 +1,24 @@
 # List of similar projects
-* [Rosyln C# - Procedural programming](https://docs.microsoft.com/en-us/visualstudio/extensibility/getting-started-with-roslyn-analyzers?view=vs-2017)
+* [F-sharp Lint](http://fsprojects.github.io/FSharpLint/)
+  * Only checks style
+  * Uses **MS Build Task** / console
+```fsharp
+Consider changing `ExampleInterface` to be prefixed with `I`.
+Error in file Program.fs on line 1 starting at column 5
+type ExampleInterface =
+     ^
+
+Consider changing `print` to PascalCase.
+Error in file Program.fs on line 2 starting at column 19
+   abstract member print : unit -> unit
+                   ^
+
+If `(+)` has no mutable arguments partially applied the lambda can be removed.
+Error in file Program.fs on line 6 starting at column 23
+    let x = List.fold (fun x y -> x + y) 0 [1;2;3]
+```
+
+
+* [Haskel - HLint](https://github.com/ndmitchell/hlint)
+
+* [Rosyln C# - However it's Procedural programming](https://docs.microsoft.com/en-us/visualstudio/extensibility/getting-started-with-roslyn-analyzers?view=vs-2017)
