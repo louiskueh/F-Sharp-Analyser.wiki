@@ -6,7 +6,7 @@
 
 # Questions
 
-Hints/Fsharp lint fufils objective in terms of 
+Hints/Fsharp lint fufills objective in terms of 
 * Stylistic correctness - **Yes**
 E.g.
 
@@ -25,3 +25,6 @@ If `(+)` has no mutable arguments partially applied the lambda can be removed.
 Error in file Program.fs on line 6 starting at column 23
     let x = List.fold (fun x y -> x + y) 0 [1;2;3]
 ```
+
+* Work on improving existing fsharp lint which is already integrated into ionide?
+* look into how fsharp lint works and assess whether to build framework?
