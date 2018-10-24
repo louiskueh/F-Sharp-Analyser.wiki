@@ -1,8 +1,27 @@
-
-
 # Research 
 * What others have done in this area
 
 # Implementation
 * Initial Implementation
 
+# Questions
+
+Hints/Fsharp lint fufils objective in terms of 
+* Stylistic correctness - **Yes**
+E.g.
+
+```fsharp
+Consider changing `print` to PascalCase.
+Error in file Program.fs on line 2 starting at column 19
+   abstract member print : unit -> unit
+```
+* Deterministic  -  **yes** 
+* Heuristic - **to a certain extent**
+
+E.g. 
+
+```fsharp
+If `(+)` has no mutable arguments partially applied the lambda can be removed.
+Error in file Program.fs on line 6 starting at column 23
+    let x = List.fold (fun x y -> x + y) 0 [1;2;3]
+```
