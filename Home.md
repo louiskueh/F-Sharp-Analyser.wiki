@@ -1,4 +1,5 @@
 # Objectives
+[Hourly Log](https://docs.google.com/spreadsheets/d/1E-dl3aIaSuBxb92qC-840WB-43ynQYcF3fNY1qzTq3g/edit?usp=sharing)
 * Research
   * Different ways to look at **hints/heuristics**
   * Semantic VS Syntax Errors
