@@ -1,13 +1,13 @@
 [Hourly Log](https://docs.google.com/spreadsheets/d/1E-dl3aIaSuBxb92qC-840WB-43ynQYcF3fNY1qzTq3g/edit?usp=sharing)
-* Research
+# Research
   * Different ways to look at **hints/heuristics**
   * Semantic VS Syntax Errors
   * Deterministic, Stlystic, Heuristic 
-* Implementation
+# Implementation
   * F# Hints
   * Errors -> F# Compiler service -> Analyser -> nice pop up
 
-* Learn F# - **Record own learning** 
+# Learn F# - **Record own learning** 
   * Use only functional language
   * Tom Clarke F# course, 1 ,2 ,3
     * Exclude lamda calculus, combinators & assessed work
