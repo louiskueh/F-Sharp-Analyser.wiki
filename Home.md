@@ -4,6 +4,7 @@
   * Semantic VS Syntax Errors
   * Deterministic, Stlystic, Heuristic 
 # Implementation
+  * [Starting analyzer](https://github.com/Krzysztof-Cieslak/FSharp.Analyzers.Sample/blob/master/Library.fs)
   * F# Hints
   * Errors -> F# Compiler service -> Analyser -> nice pop up
 
