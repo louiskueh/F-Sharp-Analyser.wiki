@@ -27,8 +27,9 @@ Error in file Program.fs on line 6 starting at column 23
 ```
 
 * Work on improving existing Fsharp lint which is already integrated into ionide?
-* look into how Fsharp lint works and assess whether to build framework?
-
+* look into how Fsharp lint works and assess whether to build own independant framework?
+* can use hint analyzer to write own match and suggestions 
+* more sophisticated, tutorial like hints targeted at new programmers 
 ## F# Learning questions
 
 ```fsharp
