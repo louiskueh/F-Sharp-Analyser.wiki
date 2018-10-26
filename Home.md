@@ -8,7 +8,7 @@
   * F# Hints
   * Errors -> F# Compiler service -> Analyser -> nice pop up
 
-# Learn F# 
+# [Learn F#](https://intranet.ee.ic.ac.uk/t.clarke/hlp/index.html) 
   * **Record own learning** 
   * Use only functional language
   * Tom Clarke F# course, 1 ,2 ,3
