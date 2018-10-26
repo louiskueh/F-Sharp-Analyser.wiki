@@ -4,7 +4,8 @@
   * Uses **MS Build Task** / console
   * Within [*ionide*](https://github.com/ionide/ionide-vscode-fsharp) 
   * Utilizes [**hints**](http://fsprojects.github.io/FSharpLint/Hints.html) analyzer to parse ast and enables users to write their own rules
-`Seems similar to objectives of the project`
+
+```The Hints analyser is inspired by HLint. The hints let users easily write their own rules which are matched against linted code and when matched produce a suggestion that the user provides as part of the hint.```
 
 
 
