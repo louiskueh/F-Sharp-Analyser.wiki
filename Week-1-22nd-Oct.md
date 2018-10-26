@@ -28,3 +28,20 @@ Error in file Program.fs on line 6 starting at column 23
 
 * Work on improving existing Fsharp lint which is already integrated into ionide?
 * look into how Fsharp lint works and assess whether to build framework?
+
+## F# Learning questions
+
+```fsharp
+let makeTriple (a,b) =
+    let p = (a*a) - (b*b)
+    let q = 2 * a * b
+    let r = a*a + b*b
+    (p,q,r)
+```
+
+Declarative? No assignments? Instead: 
+```fsharp
+let makeTriple (a,b) =
+    ((a*a) - (b*b),2 * a * b,a*a + b*b)
+
+```
