@@ -33,15 +33,15 @@ Error in file Program.fs on line 6 starting at column 23
 
 ```fsharp
 let makeTriple (a,b) =
-    let p = (a*a) - (b*b)
+    let p = square(a) - square(b)
     let q = 2 * a * b
-    let r = a*a + b*b
+    let r = square(a) + square(b)
     (p,q,r)
 ```
 
 Declarative? No assignments? Instead: 
 ```fsharp
 let makeTriple (a,b) =
-    ((a*a) - (b*b),2 * a * b,a*a + b*b)
+    (square(a) - square(b),2 * a * b,square(a) + square(b))
 
 ```
