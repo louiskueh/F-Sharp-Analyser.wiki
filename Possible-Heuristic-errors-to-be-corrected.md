@@ -23,4 +23,10 @@ Bracket mismatches are particularly likely in complex bracketed expressions, in 
 Another type of heuristic would identify expressions that are too complex and suggest a refactoring with an intermediate value to simplify. Here the idea is to get more readable code.
  
 Another type of heuristic would replace anonymous functions used in complex expressions by named subfunctions: this often makes code easier to analyse and read.
+
+# Parse errors
+ 
+Here a suggestion is probable if in typical coding it is likely to be the correct answer, has high utility if it resolves a parse error otherwise difficult to detect. Typically there will be some complex errors that are difficult to detect where such suggestions will be more valuable.
+ 
+One of the issues in F# is that intellisense means you tend to pay attention only to parse errors above the current edit point: these will be precise. Using this info it is possible to be very mislead, even though if you looked at the parse below the current edit point as well it might resolve the issue. These errors should be detected if possible. They are too complex for me easily to find you one! They can however lead to a long time staring at code not understanding why a parse error exists. Look out for things that cause difficulty as you learn F#
  
