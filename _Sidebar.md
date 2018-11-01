@@ -4,6 +4,6 @@
   * [**Possible Heuristics**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Possible-Heuristic-errors-to-be-corrected)
   * [**FSharpLint**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/FSharpLint)
 * **Implementation**
-  * [**Running FSharpLint**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/FSharpLint)
+  * [**Running FSharpLint**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Running-FSharpLint)
 * **Weekly Reports**
   * [**Week 1 22nd Oct**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Week-1-22nd-Oct)
