@@ -1,4 +1,4 @@
-
+![Picture](https://user-images.githubusercontent.com/2521843/47876699-d722ea00-de11-11e8-8265-2549674e206a.png)
 
 The screenshot shows one example of a pervasive problem in F#
 
