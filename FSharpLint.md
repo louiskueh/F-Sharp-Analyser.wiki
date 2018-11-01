@@ -1,11 +1,11 @@
 # Analysers
-* [Hints]()
+* [Hints](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Hints)
 * [NameConventions]()
 * [SourceLength]()
 * [Typography]()
 * [NestedStatements]()
 * [Number of Items]()
-* [Function Reimplementation()]
+* [Function Reimplementation]()
 * [XmlDocumentation]()
 * [Binding]()
 * [RaiseWithTooManyARguments]()
