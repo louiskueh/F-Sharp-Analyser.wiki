@@ -37,7 +37,7 @@ Functional programming exists within several procedural languages such as Javasc
 It is expected that I will be able to build up a basic understanding of F# by the *end of November*, and start programming a web application in *Fable* (Fsharp framework) to gain 
 * an understanding of how F Sharp would be used for real work
 * as well as record down the possible heuristics/errors I encounter as a beginner
-This web application would ideally be completed during the winter holidays before the start of the next term.
+This web application would ideally be completed during the winter holidays before the start of the next term (*Jan 7th*).
 ### Heuristics
 In-depth research needs to be completed to investigate different types of heuristics that could be implemented into the project. This can be from
 * surveys from open source community
@@ -47,5 +47,12 @@ In-depth research needs to be completed to investigate different types of heuris
 
 For my own experience, I would be recording down my issues throughout the project.
 
-For the planned surveys, this would ideally occur after setting up an initial implementation of the project. The current planned date is January 7th 2019.
+For the planned surveys, this would ideally occur after setting up an initial implementation of the project. The current planned date is *January 7th 2019* (for making/distributing the surveys).
+
+### Implementation
+This will be the hardest and also the most important part. Currently the visualisation is to:
+* Firstly evaluate the current similar/available projects to determine whether they can be used as an initial starting point, or if a new framework needs to be developed from scratch
+
+**From current research it is expected that some of the functionality of the project will be able to be done through current projects. Additional functionality that is not supported would then be needed to written from scratch and modified to combine with the starting code.**
+
 ## Summary of Risks 
