@@ -4,6 +4,7 @@
   * FSharpLint indepth workings?
   * Ionide indepth workings?
   * Others, e.g. Hlint/Credo?
+  * Possible heuristics hints? - surveys?
 * 
 
 # Inception report
@@ -33,4 +34,18 @@ To improve functional language skills (as someone with only basic experience) a 
 
 Functional programming exists within several procedural languages such as Javascript and Lambdas in modern C++.
 
+It is expected that I will be able to build up a basic understanding of F# by the *end of November*, and start programming a web application in *Fable* (Fsharp framework) to gain 
+* an understanding of how F Sharp would be used for real work
+* as well as record down the possible heuristics/errors I encounter as a beginner
+This web application would ideally be completed during the winter holidays before the start of the next term.
+### Heuristics
+In-depth research needs to be completed to investigate different types of heuristics that could be implemented into the project. This can be from
+* surveys from open source community
+* surveys from academics
+* surveys from industry
+* own experience (Recording down issues)
+
+For my own experience, I would be recording down my issues throughout the project.
+
+For the planned surveys, this would ideally occur after setting up an initial implementation of the project. The current planned date is January 7th 2019.
 ## Summary of Risks 
