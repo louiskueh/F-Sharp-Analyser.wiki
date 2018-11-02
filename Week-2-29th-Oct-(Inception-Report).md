@@ -1,6 +1,9 @@
 # Questions
-* Check inception report? + Second marker
+* Check inception report? + Second Marker
 * How much research should I be doing? (Literature survey)
+  * FSharpLint indepth workings?
+  * Ionide indepth workings?
+  * Others, e.g. Hlint/Credo?
 * 
 
 # Inception report
@@ -21,6 +24,13 @@ There is currently a project with similar goals called *FSharpLint*. *FSharpLint
 <Analyser here>
 
 ## Student Summary of project deliverables, fallbacks & extensions
-As someone with basic functional language experience 
+The project deliverables can be broadly broken into three parts:
+* FSharp learning
+* Heuristics Research
+* Implementation
+### FSharp Learning
+To improve functional language skills (as someone with only basic experience) a core personal objective is to learn FSharp and gain knowledge in how a functional language differs from a procedural one.
+
+Functional programming exists within several procedural languages such as Javascript and Lambdas in modern C++.
 
 ## Summary of Risks 
