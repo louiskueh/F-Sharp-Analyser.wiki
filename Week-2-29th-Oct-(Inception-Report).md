@@ -38,7 +38,7 @@ There is currently a project with similar goals called *FSharpLint*. *FSharpLint
 
 <Analyser here>
 
-## Summary of project deliverables  (similar to Implementatin plan of interim report?)
+## Summary of project deliverables  (similar to Implementation plan of interim report?)
 The project deliverables can be broadly broken into three parts:
 * FSharp learning
 * Heuristics Research
