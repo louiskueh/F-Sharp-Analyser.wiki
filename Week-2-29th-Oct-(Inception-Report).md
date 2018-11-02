@@ -8,7 +8,7 @@
   * Workload?
   * Fallbacks?
  
-* How much research should I be doing? (Literature survey, interim report background) - **Research vs Implementation**
+* How much research should I be doing? (Literature survey, interim report background) - **Research vs Implementation?**
   * FSharpLint indepth workings?
   * Ionide in-depth workings?
   * Others, e.g. Hlint/Credo?
