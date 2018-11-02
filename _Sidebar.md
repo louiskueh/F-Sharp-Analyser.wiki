@@ -8,4 +8,4 @@
   * [**Running FSharpLint**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Running-FSharpLint)
 * **Weekly Reports**
   * [**Week 1 22nd Oct**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Week-1-22nd-Oct)
-  * [**Week 2 29 Oct (Interim Report draft)**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Week-2-29th-Oct)
+  * [**Week 2 29 Oct (Inception Report draft)**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Week-2-29th-Oct)
