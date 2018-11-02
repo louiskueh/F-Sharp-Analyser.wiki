@@ -1,10 +1,12 @@
 # This week
-* Initial
+* Writing up inception report, thinking about interim
+* More research into FSharpLint
 
 # Questions
 * Check inception report? + Second Marker
   * Summary of risks?
   * Workload?
+  * Fallbacks?
  
 * How much research should I be doing? (Literature survey, interim report background)
   * FSharpLint indepth workings?
