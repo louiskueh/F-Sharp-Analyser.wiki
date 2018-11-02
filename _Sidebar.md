@@ -9,3 +9,5 @@
 * **Weekly Reports**
   * [**Week 1 22nd Oct**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Week-1-22nd-Oct)
   * [**Week 2 29 Oct (Inception Report draft)**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Week-2-29th-Oct-(Inception-Report))
+* **Meeting Feedback**
+  ** [**Week 2**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Meeting-Feedback-Week-2)
