@@ -32,7 +32,7 @@ The project deliverables can be broadly broken into three parts:
 ### FSharp Learning
 To improve functional language skills (as someone with only basic experience) a core personal objective is to learn FSharp and gain knowledge in how a functional language differs from a procedural one.
 
-Functional programming exists within several procedural languages such as Javascript and Lambdas in modern C++.
+Functional programming exists within several procedural languages such as Javascript and Lambdas in modern C++ and therefore would be incredibly useful.
 
 It is expected that I will be able to build up a basic understanding of F# by the *end of November*, and start programming a web application in *Fable* (Fsharp framework) to gain 
 * an understanding of how F Sharp would be used for real work
@@ -50,9 +50,16 @@ For my own experience, I would be recording down my issues throughout the projec
 For the planned surveys, this would ideally occur after setting up an initial implementation of the project. The current planned date is *January 7th 2019* (for making/distributing the surveys).
 
 ### Implementation
-This will be the hardest and also the most important part. Currently the visualisation is to:
-* Firstly evaluate the current similar/available projects to determine whether they can be used as an initial starting point, or if a new framework needs to be developed from scratch
+This will be the hardest and also the most important part. Currently, the visualisation is to first evaluate the current similar/available projects to determine whether they can be used as an initial starting point, or if a new framework needs to be developed from scratch
 
-**From current research it is expected that some of the functionality of the project will be able to be done through current projects. Additional functionality that is not supported would then be needed to written from scratch and modified to combine with the starting code.**
+***From current research it is expected that some of the functionality of the project will be able to be done through current projects. Additional functionality that is not supported would then be needed to written from scratch and modified to combine with the starting code. This can include writing up a new analyser/searching along a different section of the Abstract Syntax Tree***
+
+Next would be to demonstrate a working implementation for one of the heuristics. This can be a simple program that gives hints, depending on intial evaluation integrate this with Ionide.
+
+It is expected that Implementation will take up the majority of the time for this project. A rough timeline (for implementation) is as follows:
+* Nov/December 2018 - Finish evaluation of different frameworks
+* Dec/Jan 2019 - Implement a working copy of the project
+* Jan 2019 onwards - Include additional heuristics based on surveys, past experience and user feedback
+
 
 ## Summary of Risks 
