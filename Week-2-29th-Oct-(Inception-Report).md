@@ -1,6 +1,7 @@
 # This week
 * Writing up inception report, thinking about interim
 * [More research into FSharpLint](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/FSharpLint)
+* Have working implementation of FSharpLint, run via command line. Not sure how ionide displays it directly in editor? Must be VSCode API? 
 
 # Questions
 * Check inception report? + Second Marker
