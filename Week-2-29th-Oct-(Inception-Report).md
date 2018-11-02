@@ -1,6 +1,6 @@
 # This week
 * Writing up inception report, thinking about interim
-* More research into FSharpLint
+* [More research into FSharpLint](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/FSharpLint)
 
 # Questions
 * Check inception report? + Second Marker
