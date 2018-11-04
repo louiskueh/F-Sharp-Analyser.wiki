@@ -16,7 +16,21 @@ Chaining functions
 fun x -> not(isValid(x)) fun x -> x |> isValid |> not
 ```
 
-
 * [XmlDocumentation]() - check if xml
 * [Binding]() - binding errors
 * [RaiseWithTooManyARguments]() - raise? - passed with too many arguments
+
+# H Lint
+
+## Features
+```haskell
+foo xs = concat (map op xs) => concat . map op = > concatMap
+```
+* Improve code and teach author **better** style. Doing modifications one by one individually improves style.
+
+* Display semantically changing hints
+* Severity
+  * Error - parse error
+  * warning - ```concat (map f x ) => concatMap f x```
+  * suggestion - worthwhile but not to be applied blindly
+* Ignore/suppress hints based on user input, as hints do not always make sense
