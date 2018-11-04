@@ -1,4 +1,4 @@
-# Analysers
+# FSharp Lint
 * [Hints](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Hints) - write own rules and suggestions
 * [NameConventions]() - rules that define stylistic naming conventions
 * [SourceLength]() - rules that analyse sections of code, e.g. complexity, max lines in a function
