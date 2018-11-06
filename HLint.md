@@ -5,7 +5,15 @@ The absence of rhs means you expect no hints to fire. In addition ??? lets you a
 [Haskel - HLint Github](https://github.com/ndmitchell/hlint)
 
 [HLint source hints](https://github.com/ndmitchell/hlint/tree/master/src/Hint)
+# Guidelines
+* Improve code and teach author **better** style. Doing modifications one by one individually improves style.
 
+* Display semantically changing hints
+* Severity
+  * Error - parse error
+  * warning - ```concat (map f x ) => concatMap f x```
+  * suggestion - worthwhile but not to be applied blindly
+* Ignore/suppress hints based on user input, as hints do not always make sen
 # misc hints
 * bracket reduction only (e.g. ```(foo) => foo```)
 * imports => ```import A(B); import A(C) = import A(B,C)```
@@ -33,11 +41,4 @@ The absence of rhs means you expect no hints to fire. In addition ??? lets you a
 ```haskell
 foo xs = concat (map op xs) => concat . map op = > concatMap
 ```
-* Improve code and teach author **better** style. Doing modifications one by one individually improves style.
-
-* Display semantically changing hints
-* Severity
-  * Error - parse error
-  * warning - ```concat (map f x ) => concatMap f x```
-  * suggestion - worthwhile but not to be applied blindly
-* Ignore/suppress hints based on user input, as hints do not always make sense
+se
