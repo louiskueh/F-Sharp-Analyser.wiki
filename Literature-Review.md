@@ -25,7 +25,7 @@ fun x -> not(isValid(x)) fun x -> x |> isValid |> not
 * bracket reduction only (e.g. ```(foo) => foo```)
 * imports => ```import A(B); import A(C) = import A(B,C)```
 ## lambda
-
+```
 
  Concept:
     Remove all the lambdas you can be inserting only sections
@@ -44,7 +44,7 @@ fun x -> not(isValid(x)) fun x -> x |> isValid |> not
     \x -> \y -> ... ==> \x y -- lambda compression
     \x -> (x +) ==> (+) -- operator reduction
 
-
+```
 ```haskell
 foo xs = concat (map op xs) => concat . map op = > concatMap
 ```
