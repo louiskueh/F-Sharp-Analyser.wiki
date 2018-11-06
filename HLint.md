@@ -14,10 +14,31 @@ The absence of rhs means you expect no hints to fire. In addition ??? lets you a
   * warning - ```concat (map f x ) => concatMap f x```
   * suggestion - worthwhile but not to be applied blindly
 * Ignore/suppress hints based on user input, as hints do not always make sense
-# misc hints
+# Stylistic
 * bracket reduction only (e.g. ```(foo) => foo```)
 * imports => ```import A(B); import A(C) = import A(B,C)```
+* naming conventions
+* structure of code 
 
+```haskell
+yes x y = if a then b else if c then d else e -- yes x y ; | a = b ; | c = d ; | otherwise = e
+x `yes` y = if a then b else if c then d else e -- x `yes` y ; | a = b ; | c = d ; | otherwise = e
+no x y = if a then b else c
+-- foo b | c <- f b = c -- foo (f -> c) = c
+-- foo x y b z | c:cs <- f g b = c -- foo x y (f g -> c:cs) z = c
+foo b | c <- f b = c + b
+foo b | c <- f b = c where f = here
+foo b | c <- f b = c where foo = b
+foo b | c <- f b = c \
+
+```
+* pragma options for compiler 
+```haskell
+    OPTIONS_GHC -cpp => LANGUAGE CPP
+    OPTIONS_GHC -fglasgow-exts => LANGUAGE ... (in HSE)
+    OPTIONS_GHC -XFoo => LANGUAGE Foo
+    LANGUAGE A, A => LANGUAGE A
+```
 ## Lambda
  Concept:
     Remove all the lambdas you can be inserting only sections

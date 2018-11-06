@@ -22,4 +22,3 @@ fun x -> not(isValid(x)) fun x -> x |> isValid |> not
 * [RaiseWithTooManyARguments]() - raise? - passed with too many arguments
 
 
-# [Elixir - Credo](https://github.com/rrrene/credo)
