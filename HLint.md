@@ -1,3 +1,7 @@
+The general syntax is lhs -- rhs with lhs being the expression you expect to be rewritten as rhs. 
+
+The absence of rhs means you expect no hints to fire. In addition ??? lets you assert a warning without a particular suggestion, while @ tags require a specific severity -- both these features are used less commonly.
+
 # [Haskel - HLint](https://github.com/ndmitchell/hlint)
 * bracket reduction only (e.g. ```(foo) => foo```)
 * imports => ```import A(B); import A(C) = import A(B,C)```
