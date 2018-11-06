@@ -1,5 +1,4 @@
-# FSharp Lint
-* [F-sharp Lint](http://fsprojects.github.io/FSharpLint/)
+# [F-sharp Lint](http://fsprojects.github.io/FSharpLint/)
  
 * [Hints](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Hints) - write own rules and suggestions
 * [NameConventions]() - rules that define stylistic naming conventions
@@ -22,8 +21,8 @@ fun x -> not(isValid(x)) fun x -> x |> isValid |> not
 * [Binding]() - binding errors
 * [RaiseWithTooManyARguments]() - raise? - passed with too many arguments
 
-# H Lint
-[Haskel - HLint](https://github.com/ndmitchell/hlint)
+# [Haskel - HLint](https://github.com/ndmitchell/hlint)
+
 ## Features
 ```haskell
 foo xs = concat (map op xs) => concat . map op = > concatMap
@@ -36,5 +35,4 @@ foo xs = concat (map op xs) => concat . map op = > concatMap
   * warning - ```concat (map f x ) => concatMap f x```
   * suggestion - worthwhile but not to be applied blindly
 * Ignore/suppress hints based on user input, as hints do not always make sense
-# Elixir 
-[Elixir - Credo](https://github.com/rrrene/credo)
+# [Elixir - Credo](https://github.com/rrrene/credo)
