@@ -11,12 +11,11 @@ The absence of rhs means you expect no hints to fire. In addition ??? lets you a
 * imports => ```import A(B); import A(C) = import A(B,C)```
 
 ## lambda
-```
-
  Concept:
     Remove all the lambdas you can be inserting only sections
     Never create a right section with +-# as the operator (they are misparsed)
     Rules:
+```haskell
     fun a = \x -> y  -- promote lambdas, provided no where's outside the lambda
     fun x = y x  -- eta reduce, x /= mr and foo /= symbol
     \x -> y x  -- eta reduce
