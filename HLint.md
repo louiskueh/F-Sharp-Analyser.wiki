@@ -47,5 +47,17 @@ yes = ['h','e','l','l','o']
 yes (1:2:[]) = 1 -- [1,2]
 yes ['h','e'] = 1
 -- [a]++b -> a : b, but only if not in a chain of ++'s
-
+yes = [x] ++ xs -- x : xs
+no = "x" ++ xs
+no = [x] ++ xs ++ ys
+no = xs ++ [x] ++ ys
+yes = [if a then b else c] ++ xs -- (if a then b else c) : xs
+yes = [1] : [2] : [3] : [4] : [5] : [] -- [[1], [2], [3], [4], [5]]
+yes = if x == e then l2 ++ xs else [x] ++ check_elem xs -- x : check_elem xs
+data Yes = Yes (Maybe [Char]) -- Maybe String
+yes = y :: [Char] -> a -- String -> a
+instance C [Char]
+foo = [a b] ++ xs -- a b : xs
+foo = [myexpr | True, a] -- [myexpr | a]
+foo = [myexpr | False] -- []
 ```
