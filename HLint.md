@@ -18,7 +18,7 @@ The absence of rhs means you expect no hints to fire. In addition ??? lets you a
 * bracket reduction only (e.g. ```(foo) => foo```)
 * imports => ```import A(B); import A(C) = import A(B,C)```
 
-## lambda
+## Lambda
  Concept:
     Remove all the lambdas you can be inserting only sections
     Never create a right section with +-# as the operator (they are misparsed)
@@ -36,5 +36,16 @@ The absence of rhs means you expect no hints to fire. In addition ??? lets you a
     \x -> y + x ==> (y +)  -- insert section
     \x -> \y -> ... ==> \x y -- lambda compression
     \x -> (x +) ==> (+) -- operator reduction
+
+```
+
+## Lists 
+
+```haskell
+yes = 1:2:[] -- [1,2]
+yes = ['h','e','l','l','o']
+yes (1:2:[]) = 1 -- [1,2]
+yes ['h','e'] = 1
+-- [a]++b -> a : b, but only if not in a chain of ++'s
 
 ```
