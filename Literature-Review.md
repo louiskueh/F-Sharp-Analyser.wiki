@@ -24,6 +24,8 @@ fun x -> not(isValid(x)) fun x -> x |> isValid |> not
 # [Haskel - HLint](https://github.com/ndmitchell/hlint)
 
 ## Features
+
+* bracket reduction only (e.g. ```(foo) => foo```)
 ```haskell
 foo xs = concat (map op xs) => concat . map op = > concatMap
 ```
