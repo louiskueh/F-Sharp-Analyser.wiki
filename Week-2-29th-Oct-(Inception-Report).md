@@ -21,7 +21,7 @@
 * Interim report
   * evaluation plan - test bench?
 
-# Inception report
+# Interim Report
 ## Aims & background material
 
 The aim of the project: Implement more sophisticated stylistic and error hints for F# targeted at new programmers. 
