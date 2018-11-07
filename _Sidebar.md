@@ -6,6 +6,7 @@
     * [**FSharpLint**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/FSharpLint)
       * [**Hints**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Hints)
     * [**HLint**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/HLint)
+    * [**Credo**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Credo-Elixir)
 * **Implementation**
   * [**Running FSharpLint**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Running-FSharpLint)
 * **Weekly Reports**
