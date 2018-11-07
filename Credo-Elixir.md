@@ -1,8 +1,10 @@
 Credo is a static code analysis tool for the Elixir language with a focus on teaching and code consistency.
-
+* [Credo style guides](https://github.com/rrrene/elixir-style-guide)
 * [Elixir - Credo](https://github.com/rrrene/credo)
+# Styling highlights
+* Seperate nested if.. else into multiple functions if the depth is greater than 1
 # Features  
-Have a way of displaying more data
+Have a way of displaying more info about hints if needed. E.g. copy filename + line combo
 ```
 ┃ Phoenix.Channel
 ┃
@@ -50,3 +52,27 @@ Have a way of displaying more data
 ┃       while later or have to introduce a colleague to it, you might be surprised
 ┃       how much clearer things get when the "happy path" comes first.
 ```
+
+# Exit status 
+  he exit status of each check is used to construct a bit map of the types of issues which were encountered by or-ing them together to produce the final result
+```elixir
+use Bitwise
+
+issues
+|> Enum.map(&(&1.exit_status))
+|> Enum.reduce(0, &(&1 ||| &2))
+```
+with
+```
+consistency:  1
+design:       2
+readability:  4
+refactor:     8
+warning:     16
+```
+So 12 means readability + reafactoring
+
+# Suggest, list and explain
+* suggest - suggest issues
+* suggests issues and groups by file
+* explain - details and reasoning,  via `filename:line_number:column` (as above)
