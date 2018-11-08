@@ -7,3 +7,9 @@
 
 # [wartRemover](https://github.com/wartremover/wartremover)
 * https://github.com/wartremover/wartremover
+
+# [Scala - Linter](https://github.com/HairyFotr/linter)
+
+# [Scala - Abide](https://github.com/scala/scala-abide)
+
+# [Scala - clippy](https://github.com/softwaremill/scala-clippy)

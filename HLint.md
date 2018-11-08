@@ -85,9 +85,12 @@ foo = [myexpr | True, a] -- [myexpr | a]
 foo = [myexpr | False] -- []
 ```
 # ListRec
-    * List.fold = > foldl in Haskell
-    * List.foldback => foldr in Haskell
-    * List.reduce => foldl1 in haskell
+
+* List.fold = > foldl in Haskell
+* List.foldback => foldr in Haskell
+* List.reduce => foldl1 in haskell
+
+
 ```haskell
 map f [] = []
 map f (x:xs) = f x : map f xs

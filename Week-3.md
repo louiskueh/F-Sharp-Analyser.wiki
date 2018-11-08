@@ -1,3 +1,8 @@
+# Overview
+
+Most linters are simply checking 
+* styling(tabs, spaces)
+
 # Questions
 
 What is Monad?
