@@ -21,8 +21,8 @@
 * TODO: think of more ways to implement some form of teaching based on user code
     * e.g. record common beginner problems patterns, and give suggestions and explanations as to when they occur 
     * Perhaps different levels to set, based on beginner.
-        * A level 1 beginner - catch and explain why F# variables are immutable when they assign variables
-        * A level 2 - might explain why it's better to use a mapFold instead of a loop
+        * A level 1 beginner - catch and explain why F# variables are immutable when they assign variables - from experience using Elixir
+        * A level 2 - might explain why it's better to use a mapFold instead of a loop but not mutable variables
         * ..
     * Essentially a tutorial like system that will enable beginners to learn by doing F#
 ## Finding probable bugs
