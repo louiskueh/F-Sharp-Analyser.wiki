@@ -11,21 +11,31 @@
 * [Scala - Abide](https://github.com/scala/scala-abide)
 * [Scala - clippy](https://github.com/softwaremill/scala-clippy)
 # Thoughts
-* hard to come up with novel ideas
-* Most analysers have a specific case they are looking for (stylistic). Haven't found very novel solutions. 
+* lots of info especially in HLint and Scala which I current don't understand. Would like to spend some time investigating why some rules exist and how they can be applied to F#.
+* Timescale: better to look for new ideas or learn F# now, or both equally?
+* hard to come up with novel ideas 
+* Most analysers have a specific case they are looking for (stylistic). Haven't found analyser with novel solutions. 
 # Features of desired analyzer
-### Learning guidelines
+## Learning guidelines
 * feature to warn user when using immutable code (only do functional language for learning) and can be switched on/off
 * TODO: think of more ways to implement some form of teaching based on user code
-    * e.g. record common beginner problems, and give suggestions and explanations as to when they occur 
+    * e.g. record common beginner problems patterns, and give suggestions and explanations as to when they occur 
+    * Perhaps different levels to set, based on beginner.
+        * A level 1 beginner - catch and explain why F# variables are immutable when they assign variables
+        * A level 2 - might explain why it's better to use a mapFold instead of a loop
+        * ..
+    * Essentially a tutorial like system that will enable beginners to learn by doing F#
 ## Finding probable bugs
 * TODO: investigate different ways in which a function might give an incorrect heuristic based on a pervious error in the program
-* error after function ends (e.g.  missing bracket), fix brackets
+* error after function ends (e.g.  missing bracket, mismatched brackets)
 * names of variable indicate what program is doing 
     * NLP to process naming conventions and derive meaning
+        * Give user option to view derived meaning/input derived meaning of function
+        * check code against this derived meaning
+        * However code naming needs to be verbose
     * ML/AI to base on others people code with same name
         * has pitfalls with names that don't give information - e.g. `foo()`
-* 
+    * something along the lines of how Gmail asks if you forgot an attachment when you mention it in the email. Apply to F# functions.
 ## Testing
 * Automatically generate unit tests for a given function
     * can be used in conjuction with NLP to process naming conventions   
