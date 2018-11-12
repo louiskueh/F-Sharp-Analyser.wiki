@@ -11,15 +11,8 @@ Examples include:
 The ultimate goal would be to incorporate this project into *Ionide*, which is a widely used plugin for Intellisense and other features for F#.
 
 ### Background research
-There is currently a project with similar goals called *FSharpLint*. *FSharpLint* currently sits within Ionide and provides stylistic hints. The full number of analysers/features supported are listed below: 
+There is currently many other projects with similar goals called *FSharpLint*. *FSharpLint* currently sits within Ionide and provides stylistic hints. Other functional languages have numerous features that could be incoporated into F#.
 
-<Analyser here>
-
-## Summary of project deliverables  (similar to Implementation plan of interim report?)
-The project deliverables can be broadly broken into three parts:
-* FSharp learning
-* Heuristics Research
-* Implementation
 ### FSharp Learning
 To improve functional language skills (as someone with only basic experience) a core personal objective is to learn FSharp and gain knowledge in how a functional language differs from a procedural one.
 
@@ -29,12 +22,19 @@ It is expected that I will be able to build up a basic understanding of F# by th
 * an understanding of how F Sharp would be used for real work
 * as well as record down the possible heuristics/errors I encounter as a beginner
 This web application would ideally be completed during the winter holidays before the start of the next term (*Jan 7th*).
+
+## Summary of project deliverables  (similar to Implementation plan of interim report?)
+The project deliverables can be broadly broken into two parts:
+* Heuristics Research
+* Implementation
+
 ### Heuristics
 In-depth research needs to be completed to investigate different types of heuristics that could be implemented into the project. This can be from
-* surveys from open source community
-* surveys from academics
-* surveys from industry
-* own experience (Recording down issues)
+
+* research/surveys from open source community
+* research/surveys from academics
+* research/surveys from industry
+* research/own experience (Recording down issues)
 
 For my own experience, I would be recording down my issues throughout the project.
 
