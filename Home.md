@@ -79,6 +79,21 @@ let tripleList = List.map makeTriple (pairListFn [1..5])
 printfn "Triples are:%A" tripleList
 System.Console.ReadLine() // prevent the program from terminating
 ```
+
+```Function Invoke
+[<fun:Invoke@2810>; <fun:Invoke@2810>; <fun:Invoke@2810>; <fun:Invoke@2810>;
+   <fun:Invoke@2810>; <fun:Invoke@2810>; <fun:Invoke@2810>; <fun:Invoke@2810>;
+   <fun:Invoke@2810>;
+```
+
+Simplify anon function
+```fsharp
+
+let singleList  =  fun a -> (a, makeTriple a)
+let multiList  = fun lst -> List.map (fun a -> singleList a)  lst
+//versus
+let multiList pl = List.map (fun p -> p, makeTriple p) pl
+```
 ## FSharp Questions
 
 # Dictionary
