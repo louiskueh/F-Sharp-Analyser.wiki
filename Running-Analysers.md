@@ -7,6 +7,7 @@
 * `dotnet restore `
 * `dotnet build`
 * `dotnet pack`
+* `dotnet pack --output nupkgs`
 
 After packing it unzip the nuget file into the packages directory where you want to test the analyzer.
 
