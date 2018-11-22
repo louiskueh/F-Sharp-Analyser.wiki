@@ -10,7 +10,7 @@
     * [**Scala**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Scala)
 
 * **Implementation**
-  * [**Running FSharpLint**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Running-FSharpLint)
+  * [**Running FSharpLint**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Running-Analysers)
 * **Weekly Reports**
   * [**Inception Report**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Intception-Report)
   * [**Week 1 22nd Oct**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Week-1-22nd-Oct)
