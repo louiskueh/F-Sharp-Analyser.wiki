@@ -1,7 +1,7 @@
 * [**HomePage**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki)
 * **Research**
   * [**Similar projects in this area**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Similar-Projects-in-this-area)
-  * [**Possible Heuristics Suggestions**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Possible-Heuristic-errors-to-be-corrected)
+  * [**(Suggesteed)Possible Heuristics Suggestions**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Possible-Heuristic-errors-to-be-corrected)
   * [**Literature Review**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Literature-Review)
     * [**FSharpLint**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/FSharpLint)
       * [**Hints**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Hints)
