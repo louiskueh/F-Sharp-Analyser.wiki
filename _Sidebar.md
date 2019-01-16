@@ -8,6 +8,8 @@
     * [**HLint**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/HLint)
     * [**Credo**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Credo-Elixir)
     * [**Scala**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Scala)
+    * [**C#**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/C%23-Rosyln)
+
 
 * **Implementation**
   * [**Running FSharpLint**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Running-Analysers)
