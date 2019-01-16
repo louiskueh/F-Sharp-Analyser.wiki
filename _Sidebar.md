@@ -17,4 +17,5 @@
   * [**Week 2 29 Oct (Inception Report draft)**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Week-2-29th-Oct-(Inception-Report))
   * [**Week 3**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Week-3)
 * **Meeting Feedback**
-  * [**Week 2**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Meeting-Feedback-Week-2)
+  * [**Term 1Week 2**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Meeting-Feedback-Week-2)
+  * [**Term 2 Week 1**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Term-2---Meeting-%231---16-1-19)
