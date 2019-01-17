@@ -51,3 +51,41 @@ Organizes information about the project into a single object model. Allows direc
 Surfaces common APIS such as Find all references, Formatting, Code generation APIs.
 
 # Working with Syntax
+
+Syntax trees represent the lexical and syntatix structure of the source code
+* Allows tools (IDE, analysis tools) to see and process syntactic structure of source code in a users project
+* Enable tools to modify/rearrange source code
+
+
+# Syntax Trees
+* Compilation
+* Code analysis
+* Binding
+* Refactoring
+All parts of source code is identified and categorized into well known structural language elements.
+
+* All source information (text, lexicial token, whitespace, errors)
+
+``` lexical analysis, lexing or tokenization is the process of converting a sequence of characters (such as in a computer program or web page) into a sequence of tokens (strings with an assigned and thus identified meaning).```
+
+* 2 way street. Round trip back to the text it was parsed from. Created equivalent text, and a new tree edits the text.
+* Immutable, Threadsafe. 
+* 
+A syntax tree is a tree data structure, made of nodes, tokens and trivia.
+
+# Syntax Nodes
+* Declarations
+* Statements
+* Clauses
+* Expressions
+
+Non terminal, always have children. E.g. ***BinaryExpressionSyntax node class has three additional properties specific to binary operators: Left, OperatorToken, and Right. The type of Left and Right is ExpressionSyntax, and the type of OperatorToken is SyntaxToken.***
+
+# Syntax Tokens
+Smallest fragments of code. 
+* Integer literal token
+
+# Syntax Trivia
+Insignificant. E.g. whitespace, comments, preprocessor directives.
+* Leading/Trailing Trivia collections.
+* 
