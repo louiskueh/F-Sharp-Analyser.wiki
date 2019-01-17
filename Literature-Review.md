@@ -1,5 +1,6 @@
 # Literature Review
 * [Microsoft F# styleguide](https://docs.microsoft.com/en-us/dotnet/fsharp/style-guide/conventions)
+* [Rosyln Analyzer C#](https://github.com/dotnet/roslyn)
 * [FSharpLint](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/FSharpLint)
 * [Hints](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Hints)
 * [HLint](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/HLint)
