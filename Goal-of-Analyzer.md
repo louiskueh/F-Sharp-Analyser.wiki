@@ -42,10 +42,11 @@ In many cases, learning via a animated images instead of text can boost [underst
 
 ### Examples 
 
-### Using paranthesis when calling functions
+#### Using paranthesis when calling functions
 
 ```fsharp
 
+```
 
 ### Function signatures
 This section will explain to the user why function signatures are as they are e.g. why arguments passed into a function really only have one argument,  [currying](https://fsharpforfunandprofit.com/posts/currying/) `int -> int -> int`
