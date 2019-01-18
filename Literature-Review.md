@@ -96,3 +96,7 @@ refactor:     8
 warning:     16
 ```
 So 12 means readability + reafactoring. In practice for F# [discriminated unions](https://docs.microsoft.com/en-us/dotnet/fsharp/language-reference/discriminated-unions) could be useful.
+
+
+# Refs
+* [Why visual learning is better](https://www.motocms.com/blog/en/visual-content-vs-text-content/)
