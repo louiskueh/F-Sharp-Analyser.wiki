@@ -1,5 +1,5 @@
 * [**HomePage**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki)
-* [What the Analyzer will do & Why?](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Goal-of-Analyzer)
+* [**What the Analyzer will do & Why?**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Goal-of-Analyzer)
 * **Research**
   * [**F# Mistakes**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/F%23-Mistakes)
   * [**Similar projects in this area**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Similar-Projects-in-this-area)
