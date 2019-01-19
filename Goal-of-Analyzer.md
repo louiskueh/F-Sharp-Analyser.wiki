@@ -1,3 +1,26 @@
+- [What does the analyzer do?](#what-does-the-analyzer-do)
+- [Readability, Typography (easy)](#readability-typography-easy)
+- [Learning, tutorial hints (medium)](#learning-tutorial-hints-medium)
+  - [Why?](#why)
+    - [What is meant by obscurity](#what-is-meant-by-obscurity)
+  - [What exists already, and how is this different?](#what-exists-already-and-how-is-this-different)
+  - [Example of specific problems](#example-of-specific-problems)
+    - [Using paranthesis when calling functions](#using-paranthesis-when-calling-functions)
+    - [Tuples are not multiple parameters](#tuples-are-not-multiple-parameters)
+    - [Too few/Too many arguments](#too-fewtoo-many-arguments)
+    - [Lists and tuples](#lists-and-tuples)
+    - [Not and !=](#not-and)
+    - [Dont use mutable/loops!](#dont-use-mutableloops)
+    - [Function signatures](#function-signatures)
+    - [Don’t mistake simple values for function values](#dont-mistake-simple-values-for-function-values)
+  - [Examples of F# Compiler Errors](#examples-of-f-compiler-errors)
+  - [FS0001: The type ‘X’ does not match the type ‘Y’](#fs0001-the-type-x-does-not-match-the-type-y)
+    - [A. Can't mix floats and ints](#a-cant-mix-floats-and-ints)
+    - [B. Using the wrong numeric type](#b-using-the-wrong-numeric-type)
+    - [C. Passing too many arguments to a function](#c-passing-too-many-arguments-to-a-function)
+- [Smart sensing, context, Analyzer](#smart-sensing-context-analyzer)
+- [Why are you doing it?](#why-are-you-doing-it)
+
 # What does the analyzer do?
 Tackles heuristics that are hard to track down, targeted especially at beginners.
 
@@ -43,6 +66,7 @@ Alongside explanations, a graphical animation for main functions of F# (fold, re
 In many cases, learning via a animated images instead of text can boost [understanding](https://www.motocms.com/blog/en/visual-content-vs-text-content/)
 
 Often compiler hints are obscure and the solution is quite hard to find, especially for programmers new to the language. Upon compiler errors, the analyzer will determine (if any) of these errors occur, and highlight to the user the possible correct solution. E.g. perhaps you meant *this*?
+### What is meant by obscurity
 
 ## What exists already, and how is this different?
 
@@ -152,6 +176,78 @@ These examples are identical to `Example of specific problems`. In this section 
 
 ## FS0001: The type ‘X’ does not match the type ‘Y’
 This is the [most common error](https://fsharpforfunandprofit.com/troubleshooting-fsharp/#FS0001A) which is the consensus (***ADD REF HERE***) from internet research. For my own experience I have encountered this message more frequently than other messages. This could be due to the lack of understanding about types in F#.
+| The type 'float' does not match the type 'int'                                                                              | A. Can't mix floats and ints                                                                                                                    |
+|-----------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| The type 'int' does not support any operators named 'DivideByInt'                                                           | A. Can't mix floats and ints                                                                                                                    |
+| The type 'X' is not compatible with any of the types                                                                        | B. Using the wrong numeric type.                                                                                                                |
+| This type (function type) does not match the type (simple type). Note: function types have a arrow in them, like  'a -> 'b. | C. Passing too many arguments to a function.                                                                                                    |
+| This expression was expected to have (function type) but here has (simple type)                                             | C. Passing too many arguments to a function.                                                                                                    |
+| This expression was expected to have (N part function) but here has (N-1 part function)                                     | C. Passing too many arguments to a function.                                                                                                    |
+| This expression was expected to have (simple type) but here has (function type)                                             | D. Passing too few arguments to a function.                                                                                                     |
+| This expression was expected to have (type) but here has (other type)                                                       | E. Straightforward type mismatch. F. Inconsistent returns in branches or matches. G. Watch out for type inference effects buried in a function. |
+| Type mismatch. Expecting a (simple type) but given a (tuple type). Note: tuple types have a star in them, like  'a * 'b.    | H. Have you used a comma instead of space or semicolon?                                                                                         |
+| Type mismatch. Expecting a (tuple type) but given a (different tuple type).                                                 | I. Tuples must be the same type to be compared.                                                                                                 |
+| This expression was expected to have type 'a ref but here has type X                                                        | J. Don't use ! as the "not" operator.                                                                                                           |
+| The type (type) does not match the type (other type)                                                                        | K. Operator precedence (especially functions and pipes).                                                                                        |
+| This expression was expected to have type (monadic type) but here has type 'b * 'c                                          | L. let! error in computation expressions.                                                                                                       |
+
+### A. Can't mix floats and ints
+While the error message 
+
+```fsharp
+3 + 2.0 // wrong
+// => error FS0001: The type 'float' does not match the type 
+float 3 + 2.0 // corrrect
+```
+seems to be quite clear, the issue can occur in more complicated cases (particularly library functions) where it is not clear why that is the case.
+
+```fsharp
+[1..10] |> List.average   // wrong
+   // => error FS0001: The type 'int' does not support any 
+   // operators named 'DivideByInt'
+```
+
+The solution is to cast to a float first.
+
+```fsharp
+[1..10] |> List.map float |> List.average  //correct 
+[1..10] |> List.averageBy float  //correct (uses averageBy)
+
+```
+### B. Using the wrong numeric type
+
+When using wrong types the error message seems like it does not relate to the given code:
+
+```fsharp
+printfn "hello %i" 1.0  // should be a int not a float
+  // error FS0001: The type 'float' is not compatible 
+  // with any of the types byte,int16,int32.
+```
+
+A possible suggestion is to cast it first 
+```fsharp
+printfn "hello %i" (int 1.0)
+```
+
+### C. Passing too many arguments to a function
+This error was one that I personally often encountered when I started learning F, 
+
+Running FSharp with Ionide: 
+
+![1 c](https://user-images.githubusercontent.com/2521843/51426916-f51a1280-1be8-11e9-86f8-14fee47201ee.PNG)
+
+Notably the first function is being read as `int -> int -> (int -> obj)` due to the incorrect result line below. Removing the line gives
+
+![1c2](https://user-images.githubusercontent.com/2521843/51426946-49bd8d80-1be9-11e9-98b3-58cb3091aad8.PNG)
+
+which is the correct expression. Running the code gives
+
+```fsharp
+// ==> error FS0001: The type ''a -> 'b' does not match the type 'int'
+```
+
+For beginner programmers this is a particular error that does not seem to make much sense. From reading the error message, it seems as though one of the types of the argument is incorrrect when in reality there are too many arguments.
+
 
 
 
