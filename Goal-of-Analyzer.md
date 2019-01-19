@@ -250,8 +250,45 @@ which is the correct expression. Running the code gives
 
 For beginner programmers this is a particular error that does not seem to make much sense. From reading the error message, it seems as though one of the types of the argument is incorrrect when in reality there are too many arguments.
 
+In reality this is due to [currying](https://fsharpforfunandprofit.com/posts/currying/) 
+
+```fsharp
+let add x y = x + y
+let result = add 1 2 3
+// ==> error FS0001: The type ''a -> 'b' does not match the type 'int'
+```
+
+Breaking it down, the curried version
+
+```fsharp
+let add x = // only 1 parameter
+    let subFunction y =
+        x + y // x is in scope, no need to pass
+    subFunction // return the subfunction
+// the `x` parameter is baked in
+```
+
+Passing in one argument to the function the `subFunction y` is returned (with x baked in).
 
 
+Another example would be: 
+
+```fsharp
+let add1 x = x + 1
+let x = add1 2 3
+// ==> error FS0003: This value is not a function 
+// and cannot be applied
+```
+
+And breaking down the call:
+
+```fsharp
+let add1 x = x + 1
+let intermediateFn = add1 2   //returns a simple value
+let x = intermediateFn 3      //intermediateFn is not a function!
+// ==> error FS0003: This value is not a function 
+// and cannot be applied
+```
 
 # Smart sensing, context, Analyzer
 * White space
