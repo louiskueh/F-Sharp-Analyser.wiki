@@ -8,7 +8,12 @@ Each will be labelled
 
 Depending on the expected difficulty of implementation. Each seperate analyzer will target areas to help the programmer write better code and understand what they are writing. The idea is that the programmer can choose the different analyzers they wish to run. For example, a seasoned functional programmer would not appreciate a Learning analyzer, but could find the Smart Sensing analyzer useful.
 
+* Readability, Typography Analyzer
+* Learning Analyzer
+    * Example of problems
+    * Obscure compiler/parsing errors
 
+* Smart sensing, context
 
 * Background
 * F# Analyzer
@@ -16,7 +21,7 @@ Depending on the expected difficulty of implementation. Each seperate analyzer w
     * Errors made
 
 
-## Readability, Typography (easy)
+# Readability, Typography (easy)
 
 This analyzer deals with how the code is written with emphasis on readability.
 
@@ -27,9 +32,9 @@ This analyzer deals with how the code is written with emphasis on readability.
 * lambda function to be removed
 
 
-## Learning, tutorial hints (medium)
+# Learning, tutorial hints (medium)
 
-### Why? 
+## Why? 
 Functional programming exists within several procedural languages such as Javascript and Lambdas in modern C++ and therefore would be incredibly useful.
 
 These give the user insight into why something might be better written a certain way with equal semantic meaning. These hints will assume the user is unfamiliar with functional langauges.
@@ -39,16 +44,20 @@ In many cases, learning via a animated images instead of text can boost [underst
 
 Often compiler hints are obscure and the solution is quite hard to find, especially for programmers new to the language. Upon compiler errors, the analyzer will determine (if any) of these errors occur, and highlight to the user the possible correct solution. E.g. perhaps you meant *this*?
 
-### What exists already, and how is this different?
+## What exists already, and how is this different?
+
+The learning Analyzer differs from other analyzers out there in the sense that .. ***NEED TO RESEARCH***
+below in that most of the things listed would be clear to any intermediate F# Programmer from their knowledge of F# or experience when writing code. 
 
 ***NEED TO RESEARCH***
 
-### Examples 
+## Example of specific problems
 
 Some of these are from FSharp fun and profit, my own experience, as well as common errors on the web. These are all referenced.
 
 * [FSharpFunProfit](https://fsharpforfunandprofit.com/troubleshooting-fsharp/)
-#### Using paranthesis when calling functions
+
+### Using paranthesis when calling functions
 
 No paranthesis when calling functions. This is because white space is the standard separator for function parameters.
 
@@ -58,7 +67,7 @@ let result = add (1 2)  //wrong
 let result = add 1 2    //correct
 ```
 
-#### Tuples are not multiple parameters
+### Tuples are not multiple parameters
 
 Anything with a comma is a tuple. A tuple is considered one object. 
 ```fsharp
@@ -138,10 +147,15 @@ let randomFn   =  fun () -> r.Next()  //correct
 
 ```
  
-## Obscure compiler/parsing errors, heuristics
+## Examples of F# Compiler Errors
+These examples are identical to `Example of specific problems`. In this section common compiler errors  that are obscure (for beginners) are targeted. Instead of targeting common problems, here the error messages of each `FS00X` compiler errors are broken down into the possible causes and solution.
+
+## FS0001: The type ‘X’ does not match the type ‘Y’
+This is the [most common error](https://fsharpforfunandprofit.com/troubleshooting-fsharp/#FS0001A) which is the consensus (***ADD REF HERE***) from internet research. For my own experience I have encountered this message more frequently than other messages. This could be due to the lack of understanding about types in F#.
 
 
-## Smart sensing, context
+
+# Smart sensing, context, Analyzer
 * White space
 * Naming of varaiables
 
