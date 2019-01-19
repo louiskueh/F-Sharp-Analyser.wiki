@@ -176,6 +176,8 @@ These examples are identical to `Example of specific problems`. In this section 
 
 ## FS0001: The type ‘X’ does not match the type ‘Y’
 This is the [most common error](https://fsharpforfunandprofit.com/troubleshooting-fsharp/#FS0001A) which is the consensus (***ADD REF HERE***) from internet research. For my own experience I have encountered this message more frequently than other messages. This could be due to the lack of understanding about types in F#.
+
+
 | The type 'float' does not match the type 'int'                                                                              | A. Can't mix floats and ints                                                                                                                    |
 |-----------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
 | The type 'int' does not support any operators named 'DivideByInt'                                                           | A. Can't mix floats and ints                                                                                                                    |
