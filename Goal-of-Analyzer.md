@@ -11,20 +11,6 @@
     - [Function signatures](#function-signatures)
     - [Don’t mistake simple values for function values](#dont-mistake-simple-values-for-function-values)
   - [Examples of F# Compiler Errors](#examples-of-f-compiler-errors)
-  - [FS0001: The type ‘X’ does not match the type ‘Y’](#fs0001-the-type-x-does-not-match-the-type-y)
-    - [A. Can't mix floats and ints](#a-cant-mix-floats-and-ints)
-    - [B. Using the wrong numeric type](#b-using-the-wrong-numeric-type)
-    - [C. Passing too many arguments to a function](#c-passing-too-many-arguments-to-a-function)
-    - [D.Passing too few arguments to a function](#dpassing-too-few-arguments-to-a-function)
-    - [E. Straightforward type mismatch](#e-straightforward-type-mismatch)
-    - [F. Inconsistent return types in branches or matches](#f-inconsistent-return-types-in-branches-or-matches)
-    - [G. Watch out for type inference effects buried in a function](#g-watch-out-for-type-inference-effects-buried-in-a-function)
-    - [H. Comma instead of space/semicolon](#h-comma-instead-of-spacesemicolon)
-    - [I. Tuples must be the same type to be compared or pattern matched](#i-tuples-must-be-the-same-type-to-be-compared-or-pattern-matched)
-    - [J. ! is not the `NOT` operator](#j--is-not-the-not-operator)
-    - [K. Operator precedence](#k-operator-precedence)
-  - [FS0003: This value is not a function and cannot be applied](#fs0003-this-value-is-not-a-function-and-cannot-be-applied)
-    - [Using paranthesis when calling functions](#using-paranthesis-when-calling-functions)
 - [Smart sensing, context, Analyzer](#smart-sensing-context-analyzer)
 - [Why are you doing it?](#why-are-you-doing-it)
 # What does the analyzer do?
@@ -137,6 +123,7 @@ let randomFn   =  fun () -> r.Next()  //correct
 ## Examples of F# Compiler Errors
 These examples are identical to `Example of specific problems`. In this section common compiler errors  that are obscure (for beginners) are targeted. Instead of targeting common problems, here the error messages of each `FS00X` compiler errors are broken down into the possible causes and solution.
 
+The biggest section is `FS0001: The type ‘X’ does not match the type ‘Y’`, with the majority of common problems for beginners having this error.[REF]
 
 # Smart sensing, context, Analyzer
 * White space
