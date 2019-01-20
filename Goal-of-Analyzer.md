@@ -18,6 +18,14 @@
     - [A. Can't mix floats and ints](#a-cant-mix-floats-and-ints)
     - [B. Using the wrong numeric type](#b-using-the-wrong-numeric-type)
     - [C. Passing too many arguments to a function](#c-passing-too-many-arguments-to-a-function)
+    - [D.Passing too few arguments to a function](#dpassing-too-few-arguments-to-a-function)
+    - [E. Straightforward type mismatch](#e-straightforward-type-mismatch)
+    - [F. Inconsistent return types in branches or matches](#f-inconsistent-return-types-in-branches-or-matches)
+    - [G. Watch out for type inference effects buried in a function](#g-watch-out-for-type-inference-effects-buried-in-a-function)
+    - [H. Comma instead of space/semicolon](#h-comma-instead-of-spacesemicolon)
+    - [I. Tuples must be the same type to be compared or pattern matched](#i-tuples-must-be-the-same-type-to-be-compared-or-pattern-matched)
+    - [J. ! is not the `NOT` operator](#j--is-not-the-not-operator)
+    - [K. Operator precedence](#k-operator-precedence)
 - [Smart sensing, context, Analyzer](#smart-sensing-context-analyzer)
 - [Why are you doing it?](#why-are-you-doing-it)
 
@@ -191,7 +199,7 @@ This is the [most common error](https://fsharpforfunandprofit.com/troubleshootin
 | Type mismatch. Expecting a (tuple type) but given a (different tuple type).                                                 | I. Tuples must be the same type to be compared.                                                                                                 |
 | This expression was expected to have type 'a ref but here has type X                                                        | J. Don't use ! as the "not" operator.                                                                                                           |
 | The type (type) does not match the type (other type)                                                                        | K. Operator precedence (especially functions and pipes).                                                                                        |
-| This expression was expected to have type (monadic type) but here has type 'b * 'c                                          | L. let! error in computation expressions.                                                                                                       |
+
 
 ### A. Can't mix floats and ints
 While the error message 
@@ -257,6 +265,18 @@ let add x y = x + y
 let result = add 1 2 3
 // ==> error FS0001: The type ''a -> 'b' does not match the type 'int'
 ```
+Essentially the compiler is expecting another function but only gets a int in the function definition.
+
+```fsharp
+
+let add x = // 3 parameter version
+    let subFunction y =
+        let subFunction2 z =
+            x + y + z
+        subFunction2 // return the subfunction
+    subFunction
+let result = add 1 2 3
+```
 
 Breaking it down, the curried version
 
@@ -290,6 +310,106 @@ let x = intermediateFn 3      //intermediateFn is not a function!
 // and cannot be applied
 ```
 
+
+
+###  D.Passing too few arguments to a function
+Because of partial application in F#, functions with too few arguments will return a parameter baked in.
+
+```fsharp
+let line = reader.ReadLine()      //correct
+printfn "The line is %s" line     //no compiler error
+```
+### E. Straightforward type mismatch
+This error message is straightforward, and novice programmers can see that a type is wrong. As such this will not be included in the analyzer.
+
+```fsharp
+printfn "hello %s" 2
+// => error FS0001: This expression was expected to have type string  
+// but here has type int
+```
+
+### F. Inconsistent return types in branches or matches
+Every branch/match must return the same type. This can be particularly obscure. In this case the Ionide extension for VS Code already does this well.
+
+![image](https://user-images.githubusercontent.com/2521843/51438201-daa37000-1ca0-11e9-897c-c5b667836a31.png)
+
+
+### G. Watch out for type inference effects buried in a function
+Similar to `E`, a function may have a baked in type defined, 
+
+```fsharp
+let do y = 
+   // do something
+   printfn "y is %s" y
+
+do 1
+// => error FS0001: This expression was expected to have type string  
+// but here has type int 
+```
+This error is quite clear. The programmer will look for something expecting a string and should find the `%s` relatively easily. As such this will not be included in the analyzer.
+
+### H. Comma instead of space/semicolon
+As mentioned earlier commas exists only in tuples, while in many other languages it is used to define multiple arguments to a functions.
+
+```fsharp
+// define a two parameter function
+let add x y = x + 1
+
+add(x,y)   // FS0001: This expression was expected to have 
+           // type int but here has type 'a * 'b 
+```
+The error message can be obscure to novice programmers who have not encountered a tuple before.
+### I. Tuples must be the same type to be compared or pattern matched
+![image](https://user-images.githubusercontent.com/2521843/51438267-0d9a3380-1ca2-11e9-9f01-e4dd116c3e2e.png)
+
+Comparing tuples of the same type can lead to a rather obscure message as shown above. This comparison also includes calling a function argument with different lengths of tuple
+
+```fsharp
+let f(x,y) = x - y
+let temp = (1,2,3)
+f temp
+// Tuples have differing lengths 2 and 3
+```
+In this case Ionide already highlights to the user that the tuples have differing lengths, so this particular feature will not be included.
+
+### J. ! is not the `NOT` operator
+```fsharp
+let y = true
+let z = !y     //wrong
+// => error FS0001: This expression was expected to have 
+// type 'a ref but here has type bool 
+```
+This is a obscure error. However Ionide currently displays a clear error as shown below 
+![image](https://user-images.githubusercontent.com/2521843/51438378-556d8a80-1ca3-11e9-947a-f2b86e38f8d3.png)
+
+To fix simply use the not keyword : ``` let z = not y```
+This feature will not be included.
+
+### K. Operator precedence 
+In F# operator precedence can cause obscure errors as there is no clear message why the error has occured.
+```fsharp
+String.length "hello" + "world"
+   // => error FS0001: The type 'string' does not match the type 'int'\
+
+// what is really happening
+(String.length "hello") + "world" 
+```
+A simple fix is to use parantheses 
+```fsharp
+String.length ("hello" + "world")  // corrected
+```
+
+In contrast the pipe operator has low precedence compared to other operators. In the below example the pipe takes the whole expression to its left, leading to an error.
+```fsharp
+let result = 42 + [1..10] |> List.sum
+ // => => error FS0001: The type ''a list' does not match the type 'int'
+
+// what is really happening
+let result = (42 + [1..10]) |> List.sum 
+
+// fix with paranthesis
+let result = 42 + ([1..10] |> List.sum)
+```
 # Smart sensing, context, Analyzer
 * White space
 * Naming of varaiables
