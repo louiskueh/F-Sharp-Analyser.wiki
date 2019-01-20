@@ -1,6 +1,7 @@
 * [**HomePage**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki)
 * [**What the Analyzer will do & Why?**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Goal-of-Analyzer)
   * [**FS0001: The type ‘X’ does not match the type ‘Y’**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/FS0001:-The-type-%E2%80%98X%E2%80%99-does-not-match-the-type-%E2%80%98Y%E2%80%99)
+  * [**Other FS000X Compiler Errors**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Other-FS000X-Compiler-Errors)
 * **Research**
   * [**F# Mistakes**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/F%23-Mistakes)
   * [**Similar projects in this area**](https://github.com/jovanhan2/F-Sharp-Analyser/wiki/Similar-Projects-in-this-area)
