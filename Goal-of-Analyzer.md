@@ -1,18 +1,11 @@
 
-- [What does the analyzer do?](#what-does-the-analyzer-do)
-- [Readability, Typography (easy)](#readability-typography-easy)
-- [Learning, tutorial hints (medium)](#learning-tutorial-hints-medium)
-  - [Why?](#why)
-    - [What is meant by obscurity](#what-is-meant-by-obscurity)
-  - [What exists already, and how is this different?](#what-exists-already-and-how-is-this-different)
-  - [Example of specific problems](#example-of-specific-problems)
-    - [Lists and tuples](#lists-and-tuples)
-    - [Dont use mutable/loops!](#dont-use-mutableloops)
-    - [Function signatures](#function-signatures)
-    - [Don’t mistake simple values for function values](#dont-mistake-simple-values-for-function-values)
-  - [Examples of F# Compiler Errors](#examples-of-f-compiler-errors)
-- [Smart sensing, context, Analyzer](#smart-sensing-context-analyzer)
-- [Why are you doing it?](#why-are-you-doing-it)
+# Why are you doing it?
+* Rosyln analyzers
+* Context
+* Others
+* [Roslyn vs Static code](https://docs.microsoft.com/en-us/visualstudio/code-quality/roslyn-analyzers-overview?view=vs-2017)
+
+
 # What does the analyzer do?
 Tackles heuristics that are hard to track down, targeted especially at beginners.
 
@@ -30,12 +23,9 @@ Depending on the expected difficulty of implementation. Each seperate analyzer w
 
 * Smart sensing, context
 
-* Background
-* F# Analyzer
-  * Features (Group them by categories)
-    * Errors made
 
 
+# Analyzers
 # Readability, Typography (easy)
 
 This analyzer deals with how the code is written with emphasis on readability.
@@ -58,7 +48,8 @@ Alongside explanations, a graphical animation for main functions of F# (fold, re
 In many cases, learning via a animated images instead of text can boost [understanding](https://www.motocms.com/blog/en/visual-content-vs-text-content/)
 
 Often compiler hints are obscure and the solution is quite hard to find, especially for programmers new to the language. Upon compiler errors, the analyzer will determine (if any) of these errors occur, and highlight to the user the possible correct solution. E.g. perhaps you meant *this*?
-### What is meant by obscurity
+### What is meant by obscure error messages?
+
 
 ## What exists already, and how is this different?
 
@@ -129,9 +120,3 @@ The biggest section is `FS0001: The type ‘X’ does not match the type ‘Y’
 * White space
 * Naming of varaiables
 
-
-# Why are you doing it?
-* Rosyln analyzers
-* Context
-* Others
-* [Roslyn vs Static code](https://docs.microsoft.com/en-us/visualstudio/code-quality/roslyn-analyzers-overview?view=vs-2017)
