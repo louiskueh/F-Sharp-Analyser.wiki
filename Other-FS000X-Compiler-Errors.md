@@ -1,5 +1,11 @@
 # FS0003: This value is not a function and cannot be applied
+No paranthesis when calling functions. This is because white space is the standard separator for function parameters.
 
+```fsharp
+let result = add (1 2)  //wrong
+// error FS0003: This value is not a function and cannot be applied
+let result = add 1 2    //correct
+```
 This can occur when passing too many arguments.
 
 ```fsharp
