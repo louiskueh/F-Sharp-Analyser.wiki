@@ -46,8 +46,9 @@ Min 5 items max 15
 
 # Source reliability
 * Rate it by yourself
-* Source is reliable, or reliability does not matter
-* Section on how you evaluate each source systematically. For example, use colour to indicate.
+* Source is reliable, author is reliable, or reliability does not matter
+* Section on how you evaluate each source systematically. For example, use colour or stars to indicate.
+
 
 # Overall
 * Motivation restructure
